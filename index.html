@@ -1,0 +1,646 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Твоё образование</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    header nav a {
+      margin: 0 12px;
+      text-decoration: none;
+      color: #333;
+      font-size: 15px;
+    }
+
+    header .login {
+      background: #2d4bff;
+      color: white;
+      padding: 10px 22px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 70px;
+      border-radius: 20px;
+      margin: 40px 50px;
+      background: white;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      font-weight: 900;
+      line-height: 1.3;
+    }
+
+    .hero h1 span.orange {
+      color: #ff7b00;
+    }
+
+    .hero h1 span.red {
+      color: #ff3b30;
+    }
+
+    .search-box {
+      margin-top: 25px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .search-box input {
+      padding: 12px 18px;
+      font-size: 15px;
+      width: 240px;
+      border-radius: 25px;
+      border: 1px solid white;
+    }
+
+    .search-box button {
+      padding: 12px 30px;
+      font-size: 16px;
+      background: #2d4bff;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin: 40px auto;
+      padding: 50px 0;
+      background: #eef2ff;
+    }
+
+    .card {
+      background: #2d4bff;
+      color: white;
+      padding: 25px;
+      width: 260px;
+      border-radius: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    .illustration {
+      width: 50%;
+    }
+
+    .illustration img {
+      width: 100%;
+    }
+    body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: white;
+}
+
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 60px;
+background: white;
+box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+
+header .logo {
+font-size: 24px;
+font-weight: 700;
+}
+
+
+header nav a {
+margin: 0 12px;
+text-decoration: none;
+color: #333;
+font-size: 15px;
+}
+
+
+header .login {
+background: #2d4bff;
+color: white;
+padding: 10px 22px;
+border-radius: 25px;
+text-decoration: none;
+font-size: 15px;
+}
+
+
+.hero {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 70px;
+border-radius: 20px;
+margin: 40px 50px;
+background: white;
+}
+
+
+.hero h1 {
+font-size: 40px;
+font-weight: 900;
+line-height: 1.3;
+}
+
+
+.hero h1 span.orange {
+color: #ff7b00;
+}
+
+
+.hero h1 span.red {
+color: #ff3b30;
+}
+
+
+.search-box {
+margin-top: 25px;
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.search-box input {
+padding: 12px 18px;
+font-size: 15px;
+width: 240px;
+border-radius: 25px;
+}
+
+/* === SUBSCRIBE BOX === */
+.subscribe-box {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 60px 40px;
+  border-radius: 22px;
+  background: linear-gradient(145deg, #1f3bff, #1a1ee0);
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+}
+
+/* Text */
+.subscribe-box h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subscribe-box p {
+  font-size: 15px;
+  opacity: 0.9;
+  margin-bottom: 28px;
+}
+
+/* Form */
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.subscribe-form input {
+  width: 290px;
+  padding: 12px 16px;
+  border-radius: 40px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #333;
+}
+
+.subscribe-form button {
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #ff8a29, #ff4500);
+  border: none;
+  border-radius: 40px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.subscribe-form button:hover {
+  opacity: .85;
+}
+
+/* === Dekorlar === */
+.decor-circle-1,
+.decor-circle-2,
+.decor-arrow,
+.decor-lamp {
+  position: absolute;
+  pointer-events: none;
+}
+
+.decor-circle-1 {
+  top: 20px;
+  left: 40px;
+  width: 120px;
+  opacity: 0.4;
+}
+
+.decor-circle-2 {
+  top: 30px;
+  right: 40px;
+  width: 130px;
+  opacity: 0.4;
+}
+
+.decor-arrow {
+  bottom: 25px;
+  left: 50px;
+  width: 90px;
+}
+
+.decor-lamp {
+  bottom: 25px;
+  right: 60px;
+  width: 8
+}
+/* === FOOTER MAIN === */
+
+
+/* === Footer container === */
+footer {
+  width: 100%;
+  background: linear-gradient(0deg, #F7ECD9 0%, #FFF8EE 100%);
+  padding: 60px 0 40px;
+  font-family: "Inter", sans-serif;
+  color: #333;
+}
+
+/* === Grid === */
+.footer-grid {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 35px;
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* === Titles === */
+.footer-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+/* === Text === */
+.footer-text {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* === Lists === */
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 10px;
+}
+
+.footer-list a {
+  color: #444;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.footer-list a:hover {
+  color: #000;
+}
+
+/* === Divider line === */
+.footer-bottom {
+  border-top: 1px solid #e0d4c3;
+  margin-top: 40px;
+  padding-top: 16px;
+}
+
+/* === Bottom content === */
+.footer-bottom-inner {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #777;
+}
+
+/* === Icons === */
+.footer-icons a {
+  font-size: 22px;
+  text-decoration: none;
+  margin-left: 10px;
+  transition: 0.2s;
+}
+
+.footer-icons a:hover {
+  opacity: 0.7;
+}
+
+        
+
+
+
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">Твоё образование</div>
+  <nav>
+    <a href="#">Главная</a>
+    <a href="#">Курсы</a>
+    <a href="#">Генераторы</a>
+    <a href="#">Учителю</a>
+    <a href="#">Ученику</a>
+    <a href="#">Руководства</a>
+    <a href="#">Новости</a>
+    <a href="#">Магазин</a>
+  </nav>
+  <a class="login" href="#">Войти</a>
+</header>
+<section class="hero">
+  <div class="text">
+    <h1>
+      Обучающие <span class="orange">курсы</span><br>
+      Генераторы <span class="red">задач</span>
+    </h1>
+    <p>И многое другое для учителей и обучающихся.<br>Проект старается сделать онлайн образование доступным.</p>
+    <div class="search-box">
+      <input type="text" placeholder="🔍Искать по сайту...">
+      <button>Найти</button>
+    </div>
+  </div>
+  <div class="illustration">
+    <img src="./photo_8_2025-12-06_18-55-47.jpg" alt="Illustration">
+  </div>
+</section>
+<section class="cards">
+  <div class="card">
+    <h3>Курсы</h3>
+    <p>И обучающие материалы для самообразования, повышения квалификации, аттестации.</p>
+  </div>
+
+  <div class="card">
+    <h3>Генераторы</h3>
+    <p>Задания, на которые нет решений, плюс возможность большого выбора вариантов.</p>
+  </div>
+
+  <div class="card">
+    <h3>Сертификат</h3>
+    <p>Мы работаем над получением образовательной лицензии для выдачи госдокументов.</p>
+  </div>
+</section>
+<section class="programs" style="padding:50px 0; text-align:center;">
+  <h2 style="font-size:34px; margin-bottom:5px; font-weight:900;">Актуальные программы</h2>
+  <p style="color:#555; margin-bottom:40px;">Популярные образовательные программы на нашей платформе.</p>
+
+  <div style="display:flex; justify-content:center; gap:30px; flex-wrap:wrap;">
+
+    <div style="width:300px; background:white; border-radius:18px; box-shadow:0 4px 12px rgba(0,0,0,0.1); padding-bottom:20px; text-align:left;">
+      <img src="./photo_4_2025-12-06_18-55-47.jpg" style="width:100%; border-top-left-radius:18px; border-top-right-radius:18px;">
+      <div style="padding:15px;">
+        <small style="color:#777;">Математика 8 класс</small>
+        <h3 style="font-size:18px; font-weight:700;">Решение текстовых задач</h3>
+        <strong style="color:#ff6600;">1000 РУБ</strong>
+        <div style="margin-top:10px; font-size:14px; color:#666;">⏱️ 4ч 30мин &nbsp; | &nbsp; 📚 8 уроков &nbsp; | &nbsp; 👥 50 учеников</div>
+        <button style="margin-top:15px; width:100%; padding:12px; border:none; background:#ff7b00; color:white; border-radius:25px; font-size:15px; cursor:pointer;">Записаться</button>
+      </div>
+    </div>
+
+    <div style="width:300px; background:white; border-radius:18px; box-shadow:0 4px 12px rgba(0,0,0,0.1); padding-bottom:20px; text-align:left;">
+      <img src="./photo_5_2025-12-06_18-55-47.jpg" style="width:100%; border-top-left-radius:18px; border-top-right-radius:18px;">
+      <div style="padding:15px;">
+        <small style="color:#777;">UI/UX дизайн</small>
+        <h3 style="font-size:18px; font-weight:700;">UI/UX дизайн для начинающих</h3>
+        <strong style="color:#ff6600;">35000 РУБ</strong>
+        <div style="margin-top:10px; font-size:14px; color:#666;">⏱️ 22ч 30мин &nbsp; | &nbsp; 📚 34 урока &nbsp; | &nbsp; 👥 250 учеников</div>
+        <button style="margin-top:15px; width:100%; padding:12px; border:none; background:#ff7b00; color:white; border-radius:25px; font-size:15px; cursor:pointer;">Записаться</button>
+      </div>
+    </div>
+
+<div style="width:300px; background:white; border-radius:18px; box-shadow:0 4px 12px rgba(0,0,0,0.1); padding-bottom:20px; text-align:left;">
+      <img src="./photo_6_2025-12-06_18-55-47.jpg" style="width:100%; border-top-left-radius:18px; border-top-right-radius:18px;">
+      <div style="padding:15px;">
+        <small style="color:#777;">UI/UX дизайн</small>
+        <h3 style="font-size:18px; font-weight:700;">UI/UX дизайн для продолжающих</h3>
+        <strong style="color:#ff6600;">65000 РУБ</strong>
+        <div style="margin-top:10px; font-size:14px; color:#666;">⏱️ 22ч 30мин &nbsp; | &nbsp; 📚 34 урока &nbsp; | &nbsp; 👥 25 учеников</div>
+        <button style="margin-top:15px; width:100%; padding:12px; border:none; background:#ff7b00; color:white; border-radius:25px; font-size:15px; cursor:pointer;">Записаться</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section style="padding:60px 0; background:#fff3e5; display:flex; align-items:center; justify-content:center; gap:60px;">
+  <img src="./OBJECTS (1).png" style="width:380px;">
+
+  <div>
+    <h2 style="font-size:36px; font-weight:900;">Быстрый <span style="color:#ff7b00;">доступ</span></h2>
+    <ul style="list-style:none; padding:0; margin-top:20px; font-size:18px; line-height:1.8;">
+      <li>🔵 Онлайн‑курсы</li>
+      <li>🔵 Генераторы</li>
+      <li>🔵 Библиотека материалов</li>
+      <li>🔵 Методические разработки</li>
+      <li>🔵 Онлайн мероприятия</li>
+    </ul>
+  </div>
+</section>
+<section style="padding:70px 0; text-align:center;">
+<h2 style="font-size:36px; font-weight:900;">Что говорят о нас</h2>
+<p style="color:#666; margin-bottom:40px;">Учителя и ученики, которые пользуются нашей платформой</p>
+
+
+<div style="display:flex; justify-content:center; gap:30px; flex-wrap:wrap;">
+
+
+<div style="width:300px; padding:25px; background:white; border-radius:18px; box-shadow:0 4px 12px rgba(0,0,0,0.08); text-align:left;">
+<p style="color:#555; font-size:15px; line-height:1.6;">"Teachings of the great explore of truth, the master‑builder of human happiness, no one rejects or avoids pleasure itself"</p>
+<div style="margin-top:20px; display:flex; align-items:center; gap:10px;">
+<img src="./photo_2_2025-12-06_18-54-56.jpg" style="width:45px; height:45px; border-radius:50%;">
+<div>
+<strong>Finlay Kirk</strong><br>
+<small style="color:#777;">Web Developer</small>
+</div>
+</div>
+</div>
+
+
+<div style="width:300px; padding:25px; background:white; border-radius:18px; box-shadow:0 4px 12px rgba(0,0,0,0.08); text-align:left;">
+<p style="color:#555; font-size:15px; line-height:1.6;">"Complete account of the system and expound the actual contrary to popular belief, Lorem Ipsum is not simply text"</p>
+<div style="margin-top:20px; display:flex; align-items:center; gap:10px;">
+<img src="./photo_3_2025-12-06_18-54-56.jpg" style="width:45px; height:45px; border-radius:50%;">
+<div>
+<strong>Dannette P. Cervantes</strong><br>
+<small style="color:#777;">Web Design</small>
+</div>
+</div>
+</div>
+
+
+<div style="width:300px; padding:25px; background:white; border-radius:18px; box-shadow:0 4px 12px rgba(0,0,0,0.08); text-align:left;">
+<p style="color:#555; font-size:15px; line-height:1.6;">"There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration"</p>
+<div style="margin-top:20px; display:flex; align-items:center; gap:10px;">
+<img src="./photo_1_2025-12-06_18-54-56.jpg" style="width:45px; height:45px; border-radius:50%;">
+<div>
+<strong>Clara R. Altman</strong><br>
+<small style="color:#777;">UI/UX Design</small>
+</div>
+</div>        
+</div>
+</div>
+</section>
+  
+<section class="subscribe-box">
+  <div class="subscribe-content">
+    <h2>Подпишись на нашу рассылку</h2>
+    <p>Обещаем не спамить и высылать полезные материалы.</p>
+
+    <form class="subscribe-form">
+      <input type="email" placeholder="Email адрес">
+      <button type="submit">Отправить</button>
+    </form>
+  </div>
+
+  <!-- Dekorlar -->
+  <img class="decor-circle-1" src="circle1.svg" alt="">
+  <img class="decor-circle-2" src="circle2.svg" alt="">
+  <img class="decor-arrow" src="arrow.svg" alt="">
+  <img class="decor-lamp" src="lamp.svg" alt="">
+</section>
+
+
+<footer>
+  <div class="footer-grid">
+
+    <div>
+      <h3 class="footer-title">Твоё образование</h3>
+      <p class="footer-text">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+      </p>
+    </div>
+
+    <div>
+      <h3 class="footer-title">О проекте</h3>
+      <ul class="footer-list">
+        <li><a href="#">О нас</a></li>
+        <li><a href="#">Вакансии</a></li>
+        <li><a href="#">Обратная связь</a></li>
+        <li><a href="#">ЧаВо?</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="footer-title">Курсы</h3>
+      <ul class="footer-list">
+        <li><a href="#">Категории</a></li>
+        <li><a href="#">Как учиться</a></li>
+        <li><a href="#">Стать преподавателем</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="footer-title">Генераторы</h3>
+      <ul class="footer-list">
+        <li><a href="#">Домашки</a></li>
+        <li><a href="#">Экзамены</a></li>
+        <li><a href="#">Олимпиады</a></li>
+        <li><a href="#">Листы</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="footer-title">Контакты</h3>
+      <ul class="footer-list">
+        <li>+79000000000</li>
+        <li>kursy@tvoeobr.ru</li>
+        <li>г. Магнитогорск</li>
+      </ul>
+      <div class="footer-icons">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">🟧</a>
+        <a href="#">🐦</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <p class="footer-copy">твоё образование, Все права защищены, 2023-2024</p>
+
+      <div class="footer-icons">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">🟧</a>
+        <a href="#">🐦</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
